@@ -1,51 +1,81 @@
-# Contributing Guide
+# 🤝 Panduan Kontribusi
 
-Terima kasih sudah ingin berkontribusi.
+Terima kasih telah tertarik untuk berkontribusi pada **Generator Teks ke JSON**! Semua bentuk kontribusi sangat dihargai.
 
-## Alur Kontribusi
+## 📋 Cara Berkontribusi
 
-1. Fork repository ini.
-2. Buat branch fitur/perbaikan baru:
+### Melaporkan Bug
 
-```bash
-git checkout -b feat/nama-fitur
-```
+1. Buka tab [Issues](../../issues) di repositori
+2. Klik **New Issue**
+3. Pilih template **Bug Report**
+4. Isi detail bug dengan lengkap:
+   - Langkah untuk mereproduksi
+   - Perilaku yang diharapkan
+   - Perilaku yang terjadi
+   - Screenshot (jika ada)
+   - Browser dan OS yang digunakan
 
-3. Lakukan perubahan seperlunya.
-4. Jalankan pengecekan lokal:
+### Mengusulkan Fitur Baru
 
-```bash
-npm install
-npm run build
-```
+1. Buka tab [Issues](../../issues)
+2. Klik **New Issue**
+3. Pilih template **Feature Request**
+4. Jelaskan fitur yang diinginkan dan mengapa fitur tersebut berguna
 
-5. Commit perubahan dengan pesan yang jelas.
-6. Push branch ke fork Anda.
-7. Buat Pull Request ke branch `main` repository utama.
+### Mengirim Pull Request
 
-## Standar Kode
+1. **Fork** repositori ini
+2. **Clone** fork Anda:
+   ```bash
+   git clone https://github.com/username-anda/text-to-json-generator.git
+   cd text-to-json-generator
+   ```
+3. **Buat branch** baru:
+   ```bash
+   git checkout -b fitur/nama-fitur
+   ```
+4. **Install dependensi**:
+   ```bash
+   npm install
+   ```
+5. **Jalankan development server**:
+   ```bash
+   npm run dev
+   ```
+6. Lakukan perubahan dan pastikan:
+   - Kode berjalan tanpa error
+   - `npm run build` berhasil
+   - Tidak ada warning TypeScript
+7. **Commit** perubahan:
+   ```bash
+   git commit -m "feat: menambahkan fitur XYZ"
+   ```
+8. **Push** ke fork Anda:
+   ```bash
+   git push origin fitur/nama-fitur
+   ```
+9. Buat **Pull Request** ke branch `main`
 
-- Gunakan TypeScript/React dengan pola yang konsisten.
-- Gunakan Tailwind utility class seperlunya, hindari class berulang yang tidak perlu.
-- Pertahankan UI tetap sederhana dan mudah digunakan.
-- Jangan memasukkan secret/API key ke repository.
+## 📐 Standar Kode
 
-## Pelaporan Bug
+- Gunakan **TypeScript** untuk semua file `.ts` dan `.tsx`
+- Gunakan **Tailwind CSS** untuk styling (hindari CSS custom jika memungkinkan)
+- Ikuti format [Conventional Commits](https://www.conventionalcommits.org/)
+- Pastikan kode responsif untuk mobile dan desktop
+- Gunakan komponen fungsional React dengan Hooks
 
-Saat melaporkan bug, sertakan:
+## 🎯 Prioritas Kontribusi
 
-- Langkah reproduksi.
-- Hasil yang diharapkan.
-- Hasil aktual.
-- Screenshot (jika relevan).
-- Browser dan OS.
+Berikut area yang paling membutuhkan kontribusi:
 
-## Saran Fitur
+- [ ] Dukungan format input baru (YAML, TOML, dsb.)
+- [ ] Validasi JSON output
+- [ ] Tema gelap/terang
+- [ ] Internasionalisasi (i18n)
+- [ ] Unit testing
+- [ ] Aksesibilitas (a11y)
 
-Saat mengusulkan fitur baru, sertakan:
+## ❓ Pertanyaan?
 
-- Masalah yang ingin diselesaikan.
-- Alur penggunaan.
-- Dampak terhadap pengguna.
-
-Terima kasih atas kontribusinya.
+Jangan ragu untuk membuka Issue jika ada pertanyaan. Kami siap membantu!
